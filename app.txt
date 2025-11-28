@@ -1,2 +1,6 @@
 "Initial project file" 
-"Course Registration Feature added" 
+<<<<<<< HEAD
+Course Registration Feature added
+Event Calendar Feature added
+
+>>>>>>> feature-event
