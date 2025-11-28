@@ -1,1 +1,2 @@
 "Initial project file" 
+"Course Registration Feature added" 
